@@ -47,7 +47,7 @@ Prerequisiti: l&#39;opzione **Aggiungi chiave segreta agli URL** è impostata su
 
    ![magento_export_products_2.3.4.png](assets/magento_export_products_2.3.4.png)
 
-1. Seleziona
+1. Select
    * **Tipo di entità**: l&#39;entità da esportare
    * **Formato file esportazione**: *CSV*
    * **Enclosure campo**: lasciare deselezionata.
